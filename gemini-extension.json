@@ -1,0 +1,24 @@
+{
+  "name": "kosmodrom",
+  "version": "1.0.0",
+  "description": "Kosmodrom task tracker in Gemini CLI: projects, features, tasks, bugs, team chats and code context through the Kosmodrom MCP server.",
+  "mcpServers": {
+    "kosmodrom": {
+      "httpUrl": "https://mcp.kosmodrom.ai"
+    },
+    "kosmodrom-token": {
+      "httpUrl": "https://mcp-pat.kosmodrom.ai",
+      "headers": {
+        "Authorization": "Bearer ${KOSMODROM_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Kosmodrom personal access token",
+      "description": "Optional, only for the kosmodrom-token server: a personal token from the Kosmodrom profile, AI agents tab (kmt_...). Leave empty to sign in with OAuth through the kosmodrom server.",
+      "envVar": "KOSMODROM_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
