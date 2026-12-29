@@ -45,7 +45,7 @@ Deleting data and releasing versions happen only at the user's explicit request.
 
 ## Other clients
 
-Kosmodrom plugins for [Cursor](https://github.com/Kosmodrom-ai/plugin-cursor) and [VS Code and Copilot CLI](https://github.com/Kosmodrom-ai/plugin-vscode) live in their own repositories.
+Kosmodrom plugins for [Cursor](https://github.com/Kosmodrom-ai/plugin-cursor), [VS Code and Copilot CLI](https://github.com/Kosmodrom-ai/plugin-vscode), [Kimi Code](https://github.com/Kosmodrom-ai/plugin-kimi-code) and [ChatGPT](https://github.com/Kosmodrom-ai/plugin-chatgpt) live in their own repositories.
 
 ## License
 
