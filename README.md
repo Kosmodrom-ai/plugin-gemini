@@ -1,5 +1,14 @@
 # Kosmodrom extension for Gemini CLI
 
+> **No longer supported.** Use the [Kosmodrom plugin for Google Antigravity](https://github.com/Kosmodrom-ai/plugin-antigravity)
+> instead: Google has [moved Gemini CLI users to Antigravity](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
+>
+> ```sh
+> agy plugin install https://github.com/Kosmodrom-ai/plugin-antigravity
+> ```
+>
+> **Расширение больше не поддерживается.** Вместо него — [плагин Космодрома для Google Antigravity](https://github.com/Kosmodrom-ai/plugin-antigravity).
+
 Connects Gemini CLI to [Kosmodrom](https://kosmodrom.ai), a task tracker for product teams, through the Kosmodrom MCP server.
 The agent can read and update projects, features, tasks and bugs, work with team chats, worklogs and agent memory, and
 read the code of the product repositories connected to Kosmodrom - on behalf of the signed-in user and within their
